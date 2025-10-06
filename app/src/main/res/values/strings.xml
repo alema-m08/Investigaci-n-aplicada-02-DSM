@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name">Catálogo Musical</string>
+
+    <!-- Menú Principal -->
+    <string name="menu_title">Catálogo Musical</string>
+    <string name="menu_canciones">Ver Canciones</string>
+    <string name="menu_albumes">Ver Álbumes</string>
+    <string name="menu_artistas">Ver Artistas</string>
+    <string name="menu_subtitle">Explora tu música favorita</string>
+
+    <!-- Búsqueda y Filtros -->
+    <string name="buscar">Buscar</string>
+    <string name="filtrar">Filtrar</string>
+    <string name="todos">Todos</string>
+    <string name="filtrar_por_genero">Filtrar por género</string>
+    <string name="filtrar_por_artista">Filtrar por artista</string>
+    <string name="filtrar_por_album">Filtrar por álbum</string>
+    <string name="limpiar_filtros">Limpiar filtros</string>
+
+    <!-- Canciones -->
+    <string name="canciones_title">Canciones</string>
+    <string name="cancion_nombre">Nombre de la canción</string>
+    <string name="cancion_duracion">Duración</string>
+    <string name="cancion_anio">Año</string>
+    <string name="agregar_cancion">Agregar Canción</string>
+    <string name="sin_canciones">No hay canciones disponibles</string>
+
+    <!-- Álbumes -->
+    <string name="albumes_title">Álbumes</string>
+    <string name="album_nombre">Nombre del álbum</string>
+    <string name="album_anio">Año de lanzamiento</string>
+    <string name="album_canciones">Número de canciones</string>
+    <string name="agregar_album">Agregar Álbum</string>
+    <string name="sin_albumes">No hay álbumes disponibles</string>
+
+    <!-- Artistas -->
+    <string name="artistas_title">Artistas</string>
+    <string name="artista_nombre">Nombre del artista</string>
+    <string name="artista_pais">País</string>
+    <string name="artista_albumes">Número de álbumes</string>
+    <string name="agregar_artista">Agregar Artista</string>
+    <string name="sin_artistas">No hay artistas disponibles</string>
+
+    <!-- Detalles -->
+    <string name="ver_detalles">Ver detalles</string>
+    <string name="editar">Editar</string>
+    <string name="eliminar">Eliminar</string>
+
+    <!-- Mensajes -->
+    <string name="guardado_exitoso">Guardado exitosamente</string>
+    <string name="error_guardar">Error al guardar</string>
+    <string name="error_cargar">Error al cargar datos</string>
+    <string name="confirmar_eliminar">¿Está seguro de eliminar?</string>
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="m_s">Más</string>
+</resources>

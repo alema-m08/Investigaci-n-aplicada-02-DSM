@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos de Internet para Firebase -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MaterialComponents.Light.DarkActionBar"
+        tools:targetApi="31">
+
+        <!-- Activity Principal (Menú) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Activities de Canciones -->
+        <activity
+            android:name=".activities.CancionesActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".activities.AgregarCancionActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.CancionesActivity" />
+
+        <activity
+            android:name=".activities.DetalleCancionActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.CancionesActivity" />
+
+        <!-- Activities de Álbumes -->
+        <activity
+            android:name=".activities.AlbumesActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".activities.AgregarAlbumActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.AlbumesActivity" />
+
+        <activity
+            android:name=".activities.DetalleAlbumActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.AlbumesActivity" />
+
+        <!-- Activities de Artistas -->
+        <activity
+            android:name=".activities.ArtistasActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <activity
+            android:name=".activities.AgregarArtistaActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ArtistasActivity" />
+
+        <activity
+            android:name=".activities.DetalleArtistaActivity"
+            android:exported="false"
+            android:parentActivityName=".activities.ArtistasActivity" />
+
+    </application>
+
+</manifest>
